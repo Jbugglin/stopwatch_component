@@ -1,0 +1,53 @@
+:root{
+    --container-width: 100%;
+    --container-height: 200px;
+    --sw-bg: hsla(120, 100%, 21%, 0.762);
+    --text-color: white;
+}
+
+*,*::after,*::before {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.stopwatch-container {
+    background-color: var(--sw-bg);
+    color: var(--text-color);
+    padding: 2rem;
+    width: var(--container-width);
+    height: var(--container-height);
+}
+
+.stopwatch-bg {
+    height: 100%;
+    width: 100%;
+}
+
+.stopwatch-bg {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.time{
+    font-size: 4rem;
+}
+
+span {
+    width: 2rem;
+    height: 4rem;
+    text-align: center;
+    font-size: 3rem;
+}
+
+.button-container {
+    display: flex;
+    justify-content: center;
+    align-content: center;
+}
+
+input {
+    margin: 1rem 1rem;
+    padding: 1rem;
+}
